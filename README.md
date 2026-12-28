@@ -19,7 +19,7 @@ A Terraform module for managing [Amazon Elastic Container Service (ECS)](https:/
 | Name | Version |
 |------|---------|
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.0 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.8, < 7.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.0, < 7.0 |
 
 ---
 
@@ -27,7 +27,7 @@ A Terraform module for managing [Amazon Elastic Container Service (ECS)](https:/
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.8, < 7.0 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.0, < 7.0 |
 
 ---
 
@@ -39,7 +39,7 @@ Create an ECS cluster on its own:
 
 ```hcl
 module "ecs_cluster" {
-  source = "git::https://github.com/virsas/terraform-aws-ecs.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-ecs.git?ref=v3.0"
 
   cluster_create   = true
   cluster_name     = "vss-production"
@@ -74,7 +74,7 @@ Given `./json/ecr/vss-api.json`:
 
 ```hcl
 module "ecs_ecr" {
-  source = "git::https://github.com/virsas/terraform-aws-ecs.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-ecs.git?ref=v3.0"
 
   ecr_create               = true
   ecr_name                 = "vss-api"
@@ -118,7 +118,7 @@ Given `./json/td/api.template`:
 
 ```hcl
 module "ecs_td" {
-  source = "git::https://github.com/virsas/terraform-aws-ecs.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-ecs.git?ref=v3.0"
 
   td_create         = true
   td_name           = "vss-api"
@@ -162,7 +162,7 @@ Create the cluster, an ECR repository, a task definition with an EFS volume and 
 
 ```hcl
 module "ecs" {
-  source = "git::https://github.com/virsas/terraform-aws-ecs.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-ecs.git?ref=v3.0"
 
   cluster_create   = true
   cluster_name     = "vss-production"
