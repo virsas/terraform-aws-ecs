@@ -16,3 +16,7 @@
 ## [v1.3] (2026-11-19)
 
 - Added support for container command arguments in task definitions (`td_command`)
+
+## [v2.0] (2026-12-28)
+
+- Support for AWS provider v6 (`>= 5.8, < 7.0`)
